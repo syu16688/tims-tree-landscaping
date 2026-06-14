@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --color-forest: #166534;
+  --color-forest-light: #22a34a;
+  --color-earth: #92400e;
+  --color-surface: #f8faf5;
+  --color-surface-warm: #fdf6ed;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background-color: #ffffff;
+  color: #1c1917;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
